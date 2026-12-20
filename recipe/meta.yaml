@@ -3,7 +3,7 @@
 
 package:
   name: r-rcrossref
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ce6ddae677da200eb10824ec032844947b33e7a37c608d7aac65413f6f2fab04
 
 build:
-  number: 1
+  number: 2
   noarch: generic
 
   rpaths:
